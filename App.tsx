@@ -1,20 +1,16 @@
+import { StyleSheet} from 'react-native'
+import React from 'react'
+import { NavigationContainer } from '@react-navigation/native'
+import AppNavigator from './StackNavigation/Navigation/Nav'
 
-import { StyleSheet } from 'react-native';
-import { NavigationContainer } from '@react-navigation/native';
-import MainNavigationScreen from './src/NavigitionScreen/StackNave';
-
-
-
-export default function App() {
+const App = () => {
   return (
-    
-   <NavigationContainer >
-     <MainNavigationScreen />
-   </NavigationContainer>
-
-  );
+    <NavigationContainer>
+      <AppNavigator />
+    </NavigationContainer>
+  )
 }
 
-const styles = StyleSheet.create({
-  
-});
+export default App
+
+const styles = StyleSheet.create({})
